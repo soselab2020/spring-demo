@@ -6,6 +6,6 @@ import java.util.Map;
 public class HelloController {
     @GetMapping("/api/hello")
     public Map<String, String> hello() {
-        return Map.of("message", "Hello Render!");
+        return Map.of("message", "Hello Render v2!");
     }
 }
