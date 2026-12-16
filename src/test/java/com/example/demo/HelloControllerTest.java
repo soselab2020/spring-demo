@@ -12,6 +12,6 @@ class HelloControllerTest {
     @Test void helloReturnsMessage() throws Exception {
         mvc.perform(get("/api/hello"))
            .andExpect(status().isOk())
-           .andExpect(jsonPath("$.message").value("Hello Render v2!"));
+           .andExpect(jsonPath("$.message").value("Hello Render v3!"));
     }
 }
